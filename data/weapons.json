@@ -1,0 +1,348 @@
+[
+  {
+    "gameId": 54,
+    "slug": "assault-rifle",
+    "internalName": "Assault Rifle",
+    "name": "Assault Rifle",
+    "nameZh": "突击步枪",
+    "class": "Weapon",
+    "cost": 20000,
+    "sellPrice": 9000,
+    "fullAuto": true,
+    "canAds": true,
+    "timeBetweenShots": 0.07000000029802322,
+    "rpm": 857,
+    "projSpeed": 900.0,
+    "spread": 0.0,
+    "projectileCountPerShot": 1,
+    "recoilKnockback": 0,
+    "projectileForce": 250.0,
+    "range": null,
+    "hitRadius": null,
+    "meleeForce": null,
+    "damageUpgrades": null,
+    "baseDamage": null
+  },
+  {
+    "gameId": 70,
+    "slug": "sniper-rifle",
+    "internalName": "Sniper Rifle",
+    "name": "Sniper Rifle",
+    "nameZh": "狙击枪",
+    "class": "Weapon",
+    "cost": 3800,
+    "sellPrice": 1800,
+    "fullAuto": false,
+    "canAds": true,
+    "timeBetweenShots": 1.0,
+    "rpm": 60,
+    "projSpeed": 1000.0,
+    "spread": 0.0,
+    "projectileCountPerShot": 1,
+    "recoilKnockback": 0,
+    "projectileForce": 1000.0,
+    "range": null,
+    "hitRadius": null,
+    "meleeForce": null,
+    "damageUpgrades": null,
+    "baseDamage": null
+  },
+  {
+    "gameId": 68,
+    "slug": "shotgun",
+    "internalName": "Shotgun",
+    "name": "Shotgun",
+    "nameZh": "霰弹枪",
+    "class": "Weapon",
+    "cost": 150,
+    "sellPrice": 60,
+    "fullAuto": false,
+    "canAds": true,
+    "timeBetweenShots": 0.2199999988079071,
+    "rpm": 273,
+    "projSpeed": 100.0,
+    "spread": 6.0,
+    "projectileCountPerShot": 25,
+    "recoilKnockback": 5,
+    "projectileForce": 50.0,
+    "range": null,
+    "hitRadius": null,
+    "meleeForce": null,
+    "damageUpgrades": null,
+    "baseDamage": null
+  },
+  {
+    "gameId": 66,
+    "slug": "pistol",
+    "internalName": "Pistol",
+    "name": "Pistol",
+    "nameZh": "手枪",
+    "class": "Weapon",
+    "cost": 50,
+    "sellPrice": 20,
+    "fullAuto": false,
+    "canAds": true,
+    "timeBetweenShots": 0.15000000596046448,
+    "rpm": 400,
+    "projSpeed": 350.0,
+    "spread": 0.0,
+    "projectileCountPerShot": 1,
+    "recoilKnockback": 0,
+    "projectileForce": 250.0,
+    "range": null,
+    "hitRadius": null,
+    "meleeForce": null,
+    "damageUpgrades": null,
+    "baseDamage": null
+  },
+  {
+    "gameId": 69,
+    "slug": "smg",
+    "internalName": "Smg",
+    "name": "SMG",
+    "nameZh": "冲锋枪",
+    "class": "Weapon",
+    "cost": 650,
+    "sellPrice": 300,
+    "fullAuto": true,
+    "canAds": true,
+    "timeBetweenShots": 0.05000000074505806,
+    "rpm": 1200,
+    "projSpeed": 350.0,
+    "spread": 0.0,
+    "projectileCountPerShot": 1,
+    "recoilKnockback": 0,
+    "projectileForce": 250.0,
+    "range": null,
+    "hitRadius": null,
+    "meleeForce": null,
+    "damageUpgrades": null,
+    "baseDamage": null
+  },
+  {
+    "gameId": 63,
+    "slug": "knife",
+    "internalName": "Knife",
+    "name": "Knife",
+    "nameZh": "小刀",
+    "class": "Melee",
+    "cost": 45,
+    "sellPrice": 20,
+    "fullAuto": null,
+    "canAds": null,
+    "timeBetweenShots": null,
+    "rpm": null,
+    "projSpeed": null,
+    "spread": null,
+    "projectileCountPerShot": null,
+    "recoilKnockback": null,
+    "projectileForce": null,
+    "range": 1.5,
+    "hitRadius": 0.5,
+    "meleeForce": 100.0,
+    "damageUpgrades": [
+      {
+        "damage": 16,
+        "cost": 0
+      },
+      {
+        "damage": 18,
+        "cost": 14
+      },
+      {
+        "damage": 20,
+        "cost": 28
+      },
+      {
+        "damage": 22,
+        "cost": 36
+      },
+      {
+        "damage": 24,
+        "cost": 84
+      },
+      {
+        "damage": 26,
+        "cost": 190
+      },
+      {
+        "damage": 28,
+        "cost": 290
+      },
+      {
+        "damage": 32,
+        "cost": 480
+      },
+      {
+        "damage": 36,
+        "cost": 810
+      },
+      {
+        "damage": 40,
+        "cost": 1100
+      },
+      {
+        "damage": 46,
+        "cost": 1800
+      },
+      {
+        "damage": 54,
+        "cost": 3100
+      },
+      {
+        "damage": 62,
+        "cost": 6200
+      },
+      {
+        "damage": 80,
+        "cost": 14600
+      },
+      {
+        "damage": 100,
+        "cost": 19250
+      },
+      {
+        "damage": 120,
+        "cost": 28750
+      }
+    ],
+    "baseDamage": 16
+  },
+  {
+    "gameId": 57,
+    "slug": "brass-knuckles",
+    "internalName": "Brass Knuckles",
+    "name": "Brass Knuckles",
+    "nameZh": "铜指虎",
+    "class": "Melee",
+    "cost": 24,
+    "sellPrice": 4,
+    "fullAuto": null,
+    "canAds": null,
+    "timeBetweenShots": null,
+    "rpm": null,
+    "projSpeed": null,
+    "spread": null,
+    "projectileCountPerShot": null,
+    "recoilKnockback": null,
+    "projectileForce": null,
+    "range": 1.5,
+    "hitRadius": 0.5,
+    "meleeForce": 100.0,
+    "damageUpgrades": [
+      {
+        "damage": 5,
+        "cost": 0
+      },
+      {
+        "damage": 6,
+        "cost": 8
+      },
+      {
+        "damage": 7,
+        "cost": 16
+      },
+      {
+        "damage": 8,
+        "cost": 34
+      },
+      {
+        "damage": 9,
+        "cost": 60
+      },
+      {
+        "damage": 10,
+        "cost": 90
+      },
+      {
+        "damage": 12,
+        "cost": 160
+      },
+      {
+        "damage": 14,
+        "cost": 220
+      },
+      {
+        "damage": 16,
+        "cost": 480
+      },
+      {
+        "damage": 20,
+        "cost": 710
+      },
+      {
+        "damage": 25,
+        "cost": 1600
+      },
+      {
+        "damage": 30,
+        "cost": 2800
+      },
+      {
+        "damage": 35,
+        "cost": 6200
+      },
+      {
+        "damage": 42,
+        "cost": 13200
+      },
+      {
+        "damage": 50,
+        "cost": 16700
+      },
+      {
+        "damage": 60,
+        "cost": 22000
+      }
+    ],
+    "baseDamage": 5
+  },
+  {
+    "gameId": 59,
+    "slug": "crab-fishing-rod",
+    "internalName": "Crab Fishing Rod",
+    "name": "Crab-Fishing Rod",
+    "nameZh": "钓蟹竿",
+    "class": "FishingRodCrab",
+    "cost": 3,
+    "sellPrice": 3,
+    "fullAuto": null,
+    "canAds": null,
+    "timeBetweenShots": null,
+    "rpm": null,
+    "projSpeed": null,
+    "spread": null,
+    "projectileCountPerShot": null,
+    "recoilKnockback": null,
+    "projectileForce": null,
+    "range": null,
+    "hitRadius": null,
+    "meleeForce": null,
+    "damageUpgrades": null,
+    "baseDamage": null
+  },
+  {
+    "gameId": 60,
+    "slug": "dynamite",
+    "internalName": "Dynamite",
+    "name": "Dynamite",
+    "nameZh": "炸药",
+    "class": "Explosive",
+    "cost": 25,
+    "sellPrice": 10,
+    "fullAuto": null,
+    "canAds": null,
+    "timeBetweenShots": null,
+    "rpm": null,
+    "projSpeed": null,
+    "spread": null,
+    "projectileCountPerShot": null,
+    "recoilKnockback": null,
+    "projectileForce": null,
+    "range": null,
+    "hitRadius": null,
+    "meleeForce": null,
+    "damageUpgrades": null,
+    "baseDamage": null
+  }
+]

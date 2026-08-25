@@ -1,0 +1,92 @@
+[
+  {
+    "gameId": 73,
+    "slug": "snowball3",
+    "internalName": "Snowball3",
+    "name": "Snowball",
+    "nameZh": "雪球",
+    "cost": 1,
+    "sellPrice": 1,
+    "questItem": false
+  },
+  {
+    "gameId": 71,
+    "slug": "snowball1",
+    "internalName": "Snowball1",
+    "name": "Snowball",
+    "nameZh": "雪球",
+    "cost": 1,
+    "sellPrice": 1,
+    "questItem": false
+  },
+  {
+    "gameId": 72,
+    "slug": "snowball2",
+    "internalName": "Snowball2",
+    "name": "Snowball",
+    "nameZh": "雪球",
+    "cost": 1,
+    "sellPrice": 1,
+    "questItem": false
+  },
+  {
+    "gameId": 76,
+    "slug": "pufferfish-fin",
+    "internalName": "Pufferfish Fin",
+    "name": "Pufferfish Fin",
+    "nameZh": "河鲀鳍",
+    "cost": 1,
+    "sellPrice": 0,
+    "questItem": true
+  },
+  {
+    "gameId": 78,
+    "slug": "whale-fin",
+    "internalName": "Whale Fin",
+    "name": "Whale Fin",
+    "nameZh": "鲸鱼尾",
+    "cost": 1,
+    "sellPrice": 0,
+    "questItem": true
+  },
+  {
+    "gameId": 77,
+    "slug": "spidercrab-shell",
+    "internalName": "Spidercrab Shell",
+    "name": "Spider Crab Shell",
+    "nameZh": "蜘蛛蟹壳",
+    "cost": 1,
+    "sellPrice": 0,
+    "questItem": true
+  },
+  {
+    "gameId": 74,
+    "slug": "albatross-head",
+    "internalName": "Albatross Head",
+    "name": "Albatross Head",
+    "nameZh": "信天翁头",
+    "cost": 1,
+    "sellPrice": 0,
+    "questItem": true
+  },
+  {
+    "gameId": 55,
+    "slug": "badball",
+    "internalName": "Badball",
+    "name": "Badball",
+    "nameZh": "沙滩排球",
+    "cost": 3,
+    "sellPrice": 1,
+    "questItem": false
+  },
+  {
+    "gameId": 75,
+    "slug": "giantpiranhaskeleton",
+    "internalName": "GiantPiranhaSkeleton",
+    "name": "Giant Piranha Skeleton",
+    "nameZh": "大食人鲳骨头",
+    "cost": 1,
+    "sellPrice": 0,
+    "questItem": true
+  }
+]

@@ -1,0 +1,706 @@
+[
+  {
+    "slug": "empty-beer-can",
+    "internalName": "EmptyBeerCan",
+    "name": "Empty Beer Can",
+    "nameZh": "空酒罐",
+    "description": "Used for catching crustacean boss",
+    "descriptionZh": "用于捕捉甲壳类首领",
+    "cost": 8,
+    "lostOnBaitChance": 100.0,
+    "catchTimeMin": 2.0,
+    "catchTimeMax": 4.0,
+    "requireReeling": false,
+    "island": 1,
+    "lootTable": [
+      {
+        "fishable": "Spidercrab",
+        "fish": "Spider Crab",
+        "fishSlug": "spidercrab",
+        "gameId": 13,
+        "weight": 1.0,
+        "chance": 1.0
+      }
+    ]
+  },
+  {
+    "slug": "hot-dog",
+    "internalName": "HotDog",
+    "name": "Hot Dog",
+    "nameZh": "热狗",
+    "description": "Bait for bigger crustaceans",
+    "descriptionZh": "诱捕大型甲壳类动物",
+    "cost": 1,
+    "lostOnBaitChance": 40.0,
+    "catchTimeMin": 1.0,
+    "catchTimeMax": 3.0,
+    "requireReeling": false,
+    "island": 1,
+    "lootTable": [
+      {
+        "fishable": "RockCrab",
+        "fish": "Rock Crab",
+        "fishSlug": "rockcrab",
+        "gameId": 79,
+        "weight": 10.0,
+        "chance": 0.7692
+      },
+      {
+        "fishable": "Lobster",
+        "fish": "Lobster",
+        "fishSlug": "lobster",
+        "gameId": 32,
+        "weight": 3.0,
+        "chance": 0.2308
+      }
+    ]
+  },
+  {
+    "slug": "beginner-boss-lure",
+    "internalName": "Beginner Boss Lure",
+    "name": "Beginner Boss Lure",
+    "nameZh": "新手首领饵",
+    "description": "Catches beginner mini-bosses",
+    "descriptionZh": "能捕获新手迷你首领",
+    "cost": 40,
+    "lostOnBaitChance": 100.0,
+    "catchTimeMin": 1.0,
+    "catchTimeMax": 3.0,
+    "requireReeling": true,
+    "island": 2,
+    "lootTable": [
+      {
+        "fishable": "Sunfish",
+        "fish": "Sunfish",
+        "fishSlug": "sunfish",
+        "gameId": 14,
+        "weight": 10.0,
+        "chance": 0.5
+      },
+      {
+        "fishable": "Gammelgäddan",
+        "fish": "The Old Pike",
+        "fishSlug": "the-old-pike",
+        "gameId": 8,
+        "weight": 10.0,
+        "chance": 0.5
+      }
+    ]
+  },
+  {
+    "slug": "beginner-lure",
+    "internalName": "Beginner Lure",
+    "name": "Beginner Lure",
+    "nameZh": "新手鱼饵",
+    "description": "Catches beginner fish",
+    "descriptionZh": "能捕获新手鱼",
+    "cost": 3,
+    "lostOnBaitChance": 35.0,
+    "catchTimeMin": 1.0,
+    "catchTimeMax": 3.0,
+    "requireReeling": true,
+    "island": 2,
+    "lootTable": [
+      {
+        "fishable": "Cod",
+        "fish": "Cod",
+        "fishSlug": "cod",
+        "gameId": 20,
+        "weight": 10.0,
+        "chance": 0.1754
+      },
+      {
+        "fishable": "Pike",
+        "fish": "Pike",
+        "fishSlug": "pike",
+        "gameId": 38,
+        "weight": 10.0,
+        "chance": 0.1754
+      },
+      {
+        "fishable": "Piranha",
+        "fish": "Piranha",
+        "fishSlug": "piranha",
+        "gameId": 39,
+        "weight": 10.0,
+        "chance": 0.1754
+      },
+      {
+        "fishable": "Triggerfish",
+        "fish": "Triggerfish",
+        "fishSlug": "triggerfish",
+        "gameId": 50,
+        "weight": 5.0,
+        "chance": 0.0877
+      },
+      {
+        "fishable": "Goby",
+        "fish": "Goby",
+        "fishSlug": "goby",
+        "gameId": 27,
+        "weight": 5.0,
+        "chance": 0.0877
+      },
+      {
+        "fishable": "Salmon",
+        "fish": "Salmon",
+        "fishSlug": "salmon",
+        "gameId": 41,
+        "weight": 7.0,
+        "chance": 0.1228
+      },
+      {
+        "fishable": "Goldfish",
+        "fish": "Goldfish",
+        "fishSlug": "goldfish",
+        "gameId": 28,
+        "weight": 4.0,
+        "chance": 0.0702
+      },
+      {
+        "fishable": "Perch",
+        "fish": "Perch",
+        "fishSlug": "perch",
+        "gameId": 37,
+        "weight": 5.0,
+        "chance": 0.0877
+      },
+      {
+        "fishable": "Sunfish",
+        "fish": "Sunfish",
+        "fishSlug": "sunfish",
+        "gameId": 14,
+        "weight": 1.0,
+        "chance": 0.0175
+      }
+    ]
+  },
+  {
+    "slug": "leech-bait",
+    "internalName": "Leech Bait",
+    "name": "Leech Bait",
+    "nameZh": "蚂蟥饵",
+    "description": "Bait for island 2 boss",
+    "descriptionZh": "诱捕 2 号小岛的首领",
+    "cost": 1,
+    "lostOnBaitChance": 100.0,
+    "catchTimeMin": 1.0,
+    "catchTimeMax": 3.0,
+    "requireReeling": true,
+    "island": 2,
+    "lootTable": [
+      {
+        "fishable": "GiantPiranha",
+        "fish": "Giant Piranha",
+        "fishSlug": "giant-piranha",
+        "gameId": 9,
+        "weight": 1.0,
+        "chance": 1.0
+      }
+    ]
+  },
+  {
+    "slug": "carrot",
+    "internalName": "Carrot",
+    "name": "Carrot",
+    "nameZh": "胡萝卜",
+    "description": "Bait for island 3 boss",
+    "descriptionZh": "诱捕 3 号小岛的首领",
+    "cost": 100,
+    "lostOnBaitChance": 100.0,
+    "catchTimeMin": 1.0,
+    "catchTimeMax": 2.5,
+    "requireReeling": true,
+    "island": 3,
+    "lootTable": [
+      {
+        "fishable": "Pufferfish",
+        "fish": "Pufferfish",
+        "fishSlug": "pufferfish",
+        "gameId": 12,
+        "weight": 1.0,
+        "chance": 1.0
+      }
+    ]
+  },
+  {
+    "slug": "coconut",
+    "internalName": "Coconut",
+    "name": "Coconut",
+    "nameZh": null,
+    "description": "Bait for island 3 boss",
+    "descriptionZh": "诱捕 3 号小岛的首领",
+    "cost": 350,
+    "lostOnBaitChance": 100.0,
+    "catchTimeMin": 1.0,
+    "catchTimeMax": 2.5,
+    "requireReeling": true,
+    "island": 3,
+    "lootTable": [
+      {
+        "fishable": "BingBong",
+        "fish": "Bing Bong",
+        "fishSlug": "bingbong",
+        "gameId": 80,
+        "weight": 1.0,
+        "chance": 1.0
+      }
+    ]
+  },
+  {
+    "slug": "standard-boss-lure",
+    "internalName": "Standard Boss Lure",
+    "name": "Standard Boss Lure",
+    "nameZh": "标准首领饵",
+    "description": "Catches standard mini-boss",
+    "descriptionZh": "能捕获标准迷你首领",
+    "cost": 280,
+    "lostOnBaitChance": 100.0,
+    "catchTimeMin": 1.0,
+    "catchTimeMax": 2.5,
+    "requireReeling": true,
+    "island": 3,
+    "lootTable": [
+      {
+        "fishable": "BlueShark",
+        "fish": "Blue Shark",
+        "fishSlug": "blue-shark",
+        "gameId": 6,
+        "weight": 10.0,
+        "chance": 1.0
+      }
+    ]
+  },
+  {
+    "slug": "standard-lure",
+    "internalName": "Standard Lure",
+    "name": "Standard Lure",
+    "nameZh": "标准鱼饵",
+    "description": "Catches standard fish",
+    "descriptionZh": "能捕获标准鱼",
+    "cost": 15,
+    "lostOnBaitChance": 30.0,
+    "catchTimeMin": 1.0,
+    "catchTimeMax": 2.5,
+    "requireReeling": true,
+    "island": 3,
+    "lootTable": [
+      {
+        "fishable": "Catfish",
+        "fish": "Catfish",
+        "fishSlug": "catfish",
+        "gameId": 17,
+        "weight": 12.0,
+        "chance": 0.1739
+      },
+      {
+        "fishable": "Bluegill",
+        "fish": "Bluegill",
+        "fishSlug": "bluegill",
+        "gameId": 4,
+        "weight": 10.0,
+        "chance": 0.1449
+      },
+      {
+        "fishable": "YellowBoxFish",
+        "fish": "Yellow Boxfish",
+        "fishSlug": "yellow-boxfish",
+        "gameId": 52,
+        "weight": 8.0,
+        "chance": 0.1159
+      },
+      {
+        "fishable": "AngelFish",
+        "fish": "Angelfish",
+        "fishSlug": "angelfish",
+        "gameId": 0,
+        "weight": 8.0,
+        "chance": 0.1159
+      },
+      {
+        "fishable": "Needlefish",
+        "fish": "Needlefish",
+        "fishSlug": "needlefish",
+        "gameId": 34,
+        "weight": 8.0,
+        "chance": 0.1159
+      },
+      {
+        "fishable": "SeaUrchin",
+        "fish": "Sea Urchin",
+        "fishSlug": "sea-urchin",
+        "gameId": 42,
+        "weight": 10.0,
+        "chance": 0.1449
+      },
+      {
+        "fishable": "Clownfish",
+        "fish": "Clownfish",
+        "fishSlug": "clownfish",
+        "gameId": 19,
+        "weight": 6.0,
+        "chance": 0.087
+      },
+      {
+        "fishable": "Seahorse",
+        "fish": "Seahorse",
+        "fishSlug": "seahorse",
+        "gameId": 44,
+        "weight": 3.0,
+        "chance": 0.0435
+      },
+      {
+        "fishable": "Bowlfish",
+        "fish": "Bowlfish",
+        "fishSlug": "bowlfish",
+        "gameId": 16,
+        "weight": 3.0,
+        "chance": 0.0435
+      },
+      {
+        "fishable": "BlueShark",
+        "fish": "Blue Shark",
+        "fishSlug": "blue-shark",
+        "gameId": 6,
+        "weight": 1.0,
+        "chance": 0.0145
+      }
+    ]
+  },
+  {
+    "slug": "professional-boss-lure",
+    "internalName": "Professional Boss Lure",
+    "name": "Professional Boss Lure",
+    "nameZh": "专业首领饵",
+    "description": "Catches professional mini-boss",
+    "descriptionZh": "能捕获专业迷你首领",
+    "cost": 1200,
+    "lostOnBaitChance": 100.0,
+    "catchTimeMin": 1.0,
+    "catchTimeMax": 2.0,
+    "requireReeling": true,
+    "island": 4,
+    "lootTable": [
+      {
+        "fishable": "Tuna",
+        "fish": "Tuna",
+        "fishSlug": "tuna",
+        "gameId": 15,
+        "weight": 10.0,
+        "chance": 1.0
+      }
+    ]
+  },
+  {
+    "slug": "professional-lure",
+    "internalName": "Professional Lure",
+    "name": "Professional Lure",
+    "nameZh": "专业鱼饵",
+    "description": "Catches professional fish",
+    "descriptionZh": "能捕获专业鱼",
+    "cost": 50,
+    "lostOnBaitChance": 25.0,
+    "catchTimeMin": 1.0,
+    "catchTimeMax": 2.0,
+    "requireReeling": true,
+    "island": 4,
+    "lootTable": [
+      {
+        "fishable": "Belodontichthys Truncatus",
+        "fish": "Sengarat",
+        "fishSlug": "sengarat",
+        "gameId": 45,
+        "weight": 10.0,
+        "chance": 0.1282
+      },
+      {
+        "fishable": "RedSnapper",
+        "fish": "Red Snapper",
+        "fishSlug": "red-snapper",
+        "gameId": 40,
+        "weight": 10.0,
+        "chance": 0.1282
+      },
+      {
+        "fishable": "Tigerfish",
+        "fish": "Tigerfish",
+        "fishSlug": "tigerfish",
+        "gameId": 49,
+        "weight": 10.0,
+        "chance": 0.1282
+      },
+      {
+        "fishable": "Parrotfish",
+        "fish": "Parrotfish",
+        "fishSlug": "parrotfish",
+        "gameId": 36,
+        "weight": 10.0,
+        "chance": 0.1282
+      },
+      {
+        "fishable": "Bass",
+        "fish": "Bass",
+        "fishSlug": "bass",
+        "gameId": 2,
+        "weight": 10.0,
+        "chance": 0.1282
+      },
+      {
+        "fishable": "Halibut",
+        "fish": "Halibut",
+        "fishSlug": "halibut",
+        "gameId": 29,
+        "weight": 10.0,
+        "chance": 0.1282
+      },
+      {
+        "fishable": "FlyingFish",
+        "fish": "Flying Fish",
+        "fishSlug": "flying-fish",
+        "gameId": 24,
+        "weight": 5.0,
+        "chance": 0.0641
+      },
+      {
+        "fishable": "Eel",
+        "fish": "Eel",
+        "fishSlug": "eel",
+        "gameId": 23,
+        "weight": 5.0,
+        "chance": 0.0641
+      },
+      {
+        "fishable": "Voxelfish",
+        "fish": "Voxelfish",
+        "fishSlug": "voxel-fish",
+        "gameId": 51,
+        "weight": 3.0,
+        "chance": 0.0385
+      },
+      {
+        "fishable": "Dripper",
+        "fish": "Dripper",
+        "fishSlug": "dripper",
+        "gameId": 22,
+        "weight": 3.0,
+        "chance": 0.0385
+      },
+      {
+        "fishable": "Tuna",
+        "fish": "Tuna",
+        "fishSlug": "tuna",
+        "gameId": 15,
+        "weight": 1.0,
+        "chance": 0.0128
+      },
+      {
+        "fishable": "Seahorse",
+        "fish": "Seahorse",
+        "fishSlug": "seahorse",
+        "gameId": 44,
+        "weight": 1.0,
+        "chance": 0.0128
+      }
+    ]
+  },
+  {
+    "slug": "fish-bucket",
+    "internalName": "FishBucket",
+    "name": "Fish Bucket",
+    "nameZh": "鱼桶",
+    "description": "Bait for big boss",
+    "descriptionZh": "诱捕 3 号小岛的首领",
+    "cost": 0,
+    "lostOnBaitChance": 100.0,
+    "catchTimeMin": 2.0,
+    "catchTimeMax": 3.0,
+    "requireReeling": true,
+    "island": 5,
+    "lootTable": [
+      {
+        "fishable": "BowheadWhale",
+        "fish": "Bowhead Whale",
+        "fishSlug": "bowhead-whale",
+        "gameId": 7,
+        "weight": 1.0,
+        "chance": 1.0
+      }
+    ]
+  },
+  {
+    "slug": "scientific-boss-lure",
+    "internalName": "Scientific Boss Lure",
+    "name": "Scientific Boss Lure",
+    "nameZh": "科技首领饵",
+    "description": "Catches scientific mini-boss",
+    "descriptionZh": "能捕获科技迷你首领",
+    "cost": 5800,
+    "lostOnBaitChance": 100.0,
+    "catchTimeMin": 0.75,
+    "catchTimeMax": 1.5,
+    "requireReeling": true,
+    "island": 5,
+    "lootTable": [
+      {
+        "fishable": "GoblinShark",
+        "fish": "Goblin Shark",
+        "fishSlug": "goblin-shark",
+        "gameId": 10,
+        "weight": 10.0,
+        "chance": 1.0
+      }
+    ]
+  },
+  {
+    "slug": "scientific-lure",
+    "internalName": "Scientific Lure",
+    "name": "Scientific Lure",
+    "nameZh": "科技鱼饵",
+    "description": "Catches scientific fish",
+    "descriptionZh": "能捕获科技鱼",
+    "cost": 500,
+    "lostOnBaitChance": 20.0,
+    "catchTimeMin": 0.75,
+    "catchTimeMax": 1.5,
+    "requireReeling": true,
+    "island": 5,
+    "lootTable": [
+      {
+        "fishable": "Stonefish",
+        "fish": "Stonefish",
+        "fishSlug": "stonefish",
+        "gameId": 47,
+        "weight": 10.0,
+        "chance": 0.25
+      },
+      {
+        "fishable": "Blobfish",
+        "fish": "Blobfish",
+        "fishSlug": "blobfish",
+        "gameId": 3,
+        "weight": 10.0,
+        "chance": 0.25
+      },
+      {
+        "fishable": "Anglerfish",
+        "fish": "Anglerfish",
+        "fishSlug": "anglerfish",
+        "gameId": 1,
+        "weight": 10.0,
+        "chance": 0.25
+      },
+      {
+        "fishable": "Oarfish",
+        "fish": "Oarfish",
+        "fishSlug": "oarfish",
+        "gameId": 35,
+        "weight": 6.0,
+        "chance": 0.15
+      },
+      {
+        "fishable": "SuperdwarfFish",
+        "fish": "Superdwarf Fish",
+        "fishSlug": "superdwarf-fish",
+        "gameId": 48,
+        "weight": 4.0,
+        "chance": 0.1
+      }
+    ]
+  },
+  {
+    "slug": "ham",
+    "internalName": "Default Crab Bait",
+    "name": "Ham",
+    "nameZh": null,
+    "description": null,
+    "descriptionZh": null,
+    "cost": 0,
+    "lostOnBaitChance": 0.0,
+    "catchTimeMin": 1.0,
+    "catchTimeMax": 4.0,
+    "requireReeling": false,
+    "island": 1,
+    "lootTable": [
+      {
+        "fishable": "BrownCrab",
+        "fish": "Brown Crab",
+        "fishSlug": "browncrab",
+        "gameId": 21,
+        "weight": 10.0,
+        "chance": 0.5556
+      },
+      {
+        "fishable": "Shrimp",
+        "fish": "Shrimp",
+        "fishSlug": "shrimp",
+        "gameId": 46,
+        "weight": 8.0,
+        "chance": 0.4444
+      }
+    ]
+  },
+  {
+    "slug": "french-fry",
+    "internalName": "Default Fish Bait",
+    "name": "French Fry",
+    "nameZh": null,
+    "description": null,
+    "descriptionZh": null,
+    "cost": 0,
+    "lostOnBaitChance": 0.0,
+    "catchTimeMin": 2.0,
+    "catchTimeMax": 3.0,
+    "requireReeling": true,
+    "island": 1,
+    "lootTable": [
+      {
+        "fishable": "Mackerel",
+        "fish": "Mackerel",
+        "fishSlug": "mackerel",
+        "gameId": 33,
+        "weight": 10.0,
+        "chance": 0.4
+      },
+      {
+        "fishable": "Gar",
+        "fish": "Gar",
+        "fishSlug": "gar",
+        "gameId": 26,
+        "weight": 10.0,
+        "chance": 0.4
+      },
+      {
+        "fishable": "Pike",
+        "fish": "Pike",
+        "fishSlug": "pike",
+        "gameId": 38,
+        "weight": 5.0,
+        "chance": 0.2
+      }
+    ]
+  },
+  {
+    "slug": "nothing",
+    "internalName": "Empty Bait",
+    "name": "Nothing",
+    "nameZh": null,
+    "description": null,
+    "descriptionZh": null,
+    "cost": 0,
+    "lostOnBaitChance": 0.0,
+    "catchTimeMin": 1.0,
+    "catchTimeMax": 3.0,
+    "requireReeling": true,
+    "island": 0,
+    "lootTable": [
+      {
+        "fishable": "Cod",
+        "fish": "Cod",
+        "fishSlug": "cod",
+        "gameId": 20,
+        "weight": 1.0,
+        "chance": 1.0
+      }
+    ]
+  }
+]

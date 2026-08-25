@@ -1,0 +1,27 @@
+[
+  {
+    "island": 1,
+    "slug": "lighthouse",
+    "name": "Lighthouse Island"
+  },
+  {
+    "island": 2,
+    "slug": "forest-island",
+    "name": "Forest Island"
+  },
+  {
+    "island": 3,
+    "slug": "desert-island",
+    "name": "Desert Island"
+  },
+  {
+    "island": 4,
+    "slug": "rocks-island",
+    "name": "Rocks Island"
+  },
+  {
+    "island": 5,
+    "slug": "volcano-island",
+    "name": "Volcano Island"
+  }
+]

@@ -1,0 +1,217 @@
+[
+  {
+    "internalName": "I1 Bait Quest",
+    "slug": "i1-bait-quest",
+    "type": "giveBait",
+    "totalItems": 1,
+    "onlyCreatures": false,
+    "islandToUnlock": 2,
+    "questItems": [
+      "Beer"
+    ],
+    "baitToReceivePathId": 9873
+  },
+  {
+    "internalName": "I1 Boat Quest",
+    "slug": "i1-boat-quest",
+    "type": "unlockBoat",
+    "totalItems": 1,
+    "onlyCreatures": false,
+    "islandToUnlock": null,
+    "questItems": [
+      "path:8720"
+    ],
+    "baitToReceivePathId": null
+  },
+  {
+    "internalName": "I1 Sell Quest",
+    "slug": "i1-sell-quest",
+    "type": "money",
+    "totalItems": 1,
+    "onlyCreatures": false,
+    "islandToUnlock": null,
+    "questItems": [],
+    "baitToReceivePathId": null
+  },
+  {
+    "internalName": "I2 Bait Quest",
+    "slug": "i2-bait-quest",
+    "type": "giveBait",
+    "totalItems": 3,
+    "onlyCreatures": false,
+    "islandToUnlock": null,
+    "questItems": [
+      "Leech"
+    ],
+    "baitToReceivePathId": 9877
+  },
+  {
+    "internalName": "I2 Island Quest",
+    "slug": "i2-island-quest",
+    "type": "unlockIsland",
+    "totalItems": 1,
+    "onlyCreatures": false,
+    "islandToUnlock": 3,
+    "questItems": [
+      "path:9032"
+    ],
+    "baitToReceivePathId": null
+  },
+  {
+    "internalName": "I2 Sell Quest",
+    "slug": "i2-sell-quest",
+    "type": "money",
+    "totalItems": 1,
+    "onlyCreatures": false,
+    "islandToUnlock": null,
+    "questItems": [],
+    "baitToReceivePathId": null
+  },
+  {
+    "internalName": "I3 Bait Quest",
+    "slug": "i3-bait-quest",
+    "type": "giveBait",
+    "totalItems": 1,
+    "onlyCreatures": false,
+    "islandToUnlock": null,
+    "questItems": [
+      "Superdwarf Fish",
+      "Seahorse",
+      "Oarfish",
+      "Needlefish",
+      "Dripper",
+      "Bowlfish",
+      "Bing Bong"
+    ],
+    "baitToReceivePathId": 9878
+  },
+  {
+    "internalName": "I3 Grillmaster Quest",
+    "slug": "i3-grillmaster-quest",
+    "type": "unlockGrill",
+    "totalItems": 1,
+    "onlyCreatures": false,
+    "islandToUnlock": null,
+    "questItems": [
+      "Blue Shark",
+      "Goblin Shark"
+    ],
+    "baitToReceivePathId": null
+  },
+  {
+    "internalName": "I3 Island Quest",
+    "slug": "i3-island-quest",
+    "type": "unlockIsland",
+    "totalItems": 1,
+    "onlyCreatures": false,
+    "islandToUnlock": 4,
+    "questItems": [
+      "path:8702"
+    ],
+    "baitToReceivePathId": null
+  },
+  {
+    "internalName": "I3 Sell Quest",
+    "slug": "i3-sell-quest",
+    "type": "money",
+    "totalItems": 1,
+    "onlyCreatures": false,
+    "islandToUnlock": null,
+    "questItems": [],
+    "baitToReceivePathId": null
+  },
+  {
+    "internalName": "I4 Roulette Quest",
+    "slug": "i4-roulette-quest",
+    "type": "nothing",
+    "totalItems": 0,
+    "onlyCreatures": false,
+    "islandToUnlock": null,
+    "questItems": [],
+    "baitToReceivePathId": null
+  },
+  {
+    "internalName": "I4 Seagull Quest",
+    "slug": "i4-seagull-quest",
+    "type": "unlockIsland",
+    "totalItems": 1,
+    "onlyCreatures": false,
+    "islandToUnlock": 5,
+    "questItems": [
+      "path:8767"
+    ],
+    "baitToReceivePathId": null
+  },
+  {
+    "internalName": "I4 Slots Quest",
+    "slug": "i4-slots-quest",
+    "type": "nothing",
+    "totalItems": 0,
+    "onlyCreatures": false,
+    "islandToUnlock": null,
+    "questItems": [],
+    "baitToReceivePathId": null
+  },
+  {
+    "internalName": "I4 Store Clerc Quest",
+    "slug": "i4-store-clerc-quest",
+    "type": "money",
+    "totalItems": 1,
+    "onlyCreatures": false,
+    "islandToUnlock": null,
+    "questItems": [],
+    "baitToReceivePathId": null
+  },
+  {
+    "internalName": "I4 WeaponSeller Quest",
+    "slug": "i4-weaponseller-quest",
+    "type": "money",
+    "totalItems": 1,
+    "onlyCreatures": false,
+    "islandToUnlock": null,
+    "questItems": [],
+    "baitToReceivePathId": null
+  },
+  {
+    "internalName": "15 Boat Quest",
+    "slug": "15-boat-quest",
+    "type": "nothing",
+    "totalItems": 1,
+    "onlyCreatures": false,
+    "islandToUnlock": null,
+    "questItems": [],
+    "baitToReceivePathId": null
+  },
+  {
+    "internalName": "15 Store Quest",
+    "slug": "15-store-quest",
+    "type": "money",
+    "totalItems": 1,
+    "onlyCreatures": false,
+    "islandToUnlock": null,
+    "questItems": [],
+    "baitToReceivePathId": null
+  },
+  {
+    "internalName": "I5 Whale Bait Quest",
+    "slug": "i5-whale-bait-quest",
+    "type": "giveBait",
+    "totalItems": 5,
+    "onlyCreatures": true,
+    "islandToUnlock": null,
+    "questItems": [],
+    "baitToReceivePathId": 9884
+  },
+  {
+    "internalName": "I5 Whale Quest",
+    "slug": "i5-whale-quest",
+    "type": "finalBoss",
+    "totalItems": 0,
+    "onlyCreatures": false,
+    "islandToUnlock": null,
+    "questItems": [
+      "path:8719"
+    ],
+    "baitToReceivePathId": null
+  }
+]

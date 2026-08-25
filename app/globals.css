@@ -1,26 +1,55 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --lagoon-950: #0b2428;
+  --lagoon-900: #13353b;
+  --lagoon-800: #1c4a51;
+  --foam: #eef6f2;
+  --sand: #f4eee3;
+  --paper: #fffaf2;
+  --ink: #163033;
+  --muted: #5d7478;
+  --line: #d7cbb6;
+  --teal: #1f8a7a;
+  --teal-deep: #17695d;
+  --sun: #e2b13a;
+  --coral: #d66a4c;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-lagoon-950: var(--lagoon-950);
+  --color-lagoon-900: var(--lagoon-900);
+  --color-lagoon-800: var(--lagoon-800);
+  --color-foam: var(--foam);
+  --color-sand: var(--sand);
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-teal: var(--teal);
+  --color-teal-deep: var(--teal-deep);
+  --color-sun: var(--sun);
+  --color-coral: var(--coral);
+  --font-sans: var(--font-outfit);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--sand);
+  background-image:
+    radial-gradient(1200px 500px at 10% -10%, rgba(46, 180, 166, 0.12), transparent 50%),
+    radial-gradient(900px 400px at 100% 0%, rgba(226, 177, 58, 0.14), transparent 45%);
+  color: var(--ink);
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--sun) 70%, white);
+  color: var(--ink);
 }
