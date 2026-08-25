@@ -32,7 +32,7 @@ export default async function ItemDetailPage({ params }: PageProps<"/items/[slug
 
   const crumbs = [
     { name: "Home", path: "/" },
-    { name: "Items", path: "/items" },
+    { name: "Trophies", path: "/items" },
     { name: item.name, path: `/items/${item.slug}` },
   ];
 
@@ -48,7 +48,6 @@ export default async function ItemDetailPage({ params }: PageProps<"/items/[slug
       <StatGrid
         stats={[
           { label: "Category", value: item.category },
-          { label: "Chinese name", value: item.nameZh },
           { label: "Cost", value: item.cost },
           { label: "Sell price", value: item.sellPrice },
         ]}

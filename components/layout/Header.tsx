@@ -68,6 +68,9 @@ export function Header() {
           <Link href="/guides" className="py-2 font-medium hover:text-sun">
             Guides
           </Link>
+          <Link href="/about" className="py-2 font-medium hover:text-sun">
+            About
+          </Link>
         </nav>
         <div className="ml-auto flex items-center gap-3">
           <div className="hidden w-72 md:block">

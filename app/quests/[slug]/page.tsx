@@ -55,7 +55,7 @@ export default async function QuestDetailPage({ params }: PageProps<"/quests/[sl
         <BulletList items={quest.questItems} />
       </DetailSection>
       <RelatedGroup title="Location" links={islandLinks(quest.locations)} />
-      <RelatedGroup title="Related Items" links={itemLinks(quest.relatedItems)} />
+      <RelatedGroup title="Related bait & trophies" links={itemLinks(quest.relatedItems)} />
       <RelatedGroup title="Related Fish" links={fishLinks(quest.relatedFish)} />
     </article>
   );

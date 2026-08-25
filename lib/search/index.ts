@@ -16,7 +16,7 @@ export function getSearchIndex(): SearchHit[] {
       slug: entry.slug,
       name: entry.name,
       href: `/fish/${entry.slug}`,
-      description: [entry.nameZh, entry.class].filter(Boolean).join(" — ") || undefined,
+      description: entry.class || undefined,
     }));
 
   const bait = getAllBaits().map((entry) => ({
@@ -25,7 +25,7 @@ export function getSearchIndex(): SearchHit[] {
     slug: entry.slug,
     name: entry.name,
     href: `/bait/${entry.slug}`,
-    description: [entry.nameZh, entry.description].filter(Boolean).join(" — ") || undefined,
+      description: entry.description || undefined,
   }));
 
   const bosses = getBosses().map((entry) => ({
@@ -34,7 +34,7 @@ export function getSearchIndex(): SearchHit[] {
     slug: entry.slug,
     name: entry.name,
     href: `/bosses/${entry.slug}`,
-    description: [entry.nameZh, entry.bossType].filter(Boolean).join(" — ") || undefined,
+    description: entry.bossType || undefined,
   }));
 
   const items = getAllItems().map((entry) => ({
@@ -43,7 +43,7 @@ export function getSearchIndex(): SearchHit[] {
     slug: entry.slug,
     name: entry.name,
     href: `/items/${entry.slug}`,
-    description: [entry.nameZh, entry.category].filter(Boolean).join(" — ") || undefined,
+    description: entry.category || undefined,
   }));
 
   const weapons = getAllWeapons().map((entry) => ({
@@ -52,7 +52,7 @@ export function getSearchIndex(): SearchHit[] {
     slug: entry.slug,
     name: entry.name,
     href: `/weapons/${entry.slug}`,
-    description: [entry.nameZh, entry.class].filter(Boolean).join(" — ") || undefined,
+    description: entry.class || undefined,
   }));
 
   const quests = getAllQuests().map((entry) => ({
@@ -102,7 +102,7 @@ export const SEARCH_TYPE_LABELS: Record<SearchHit["type"], string> = {
   fish: "Fish",
   bait: "Bait",
   boss: "Bosses",
-  item: "Items",
+  item: "Trophies",
   weapon: "Weapons",
   quest: "Quests",
   island: "Islands",

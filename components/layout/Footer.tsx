@@ -39,13 +39,16 @@ export function Footer() {
                 </Link>
               </li>
             ))}
-            {NAV.extra.map((item) => (
-              <li key={item.href}>
-                <Link href={item.href} className="hover:text-sun">
-                  {item.label}
-                </Link>
-              </li>
-            ))}
+            <li>
+              <Link href="/guides" className="hover:text-sun">
+                Guides
+              </Link>
+            </li>
+            <li>
+              <Link href="/about" className="hover:text-sun">
+                About
+              </Link>
+            </li>
             <li>
               <Link href="/privacy" className="hover:text-sun">
                 Privacy

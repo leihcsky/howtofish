@@ -153,7 +153,7 @@
     "description": "Match weapon cost and HP from the dump to the boss you are fighting.",
     "body": "Early bosses (Spider Crab 750 HP, Giant Piranha 2500 HP) are fine on Pistol ($50) or Shotgun ($150, 25 pellets).\n\nMid bosses such as Pufferfish (18000 HP) and Albatross (7800 HP) want SMG ($650, 1200 RPM) or better.\n\nThe Mutated Bowhead Whale is 38000 HP. Assault Rifle ($20000, 857 RPM) and Sniper Rifle ($3800) are the dump’s late guns. Knife and Brass Knuckles have upgrade paths but lose to firearms on high-HP bosses.\n\nBuy a gun before cosmetics. Extended magazine and optics are attachment trees, not a separate dump table.",
     "relatedFish": ["spidercrab", "giant-piranha", "pufferfish", "albatross", "mutated-bowhead-whale"],
-    "relatedItems": ["pistol", "shotgun", "smg", "sniper-rifle", "assault-rifle"],
+    "relatedItems": ["pistol", "shotgun", "smg", "sniper-rifle", "assault-rifle", "dynamite"],
     "relatedIslands": ["lighthouse", "forest-island", "desert-island", "rocks-island", "volcano-island"],
     "updatedAt": "2026-08-25",
     "source": "game-data",

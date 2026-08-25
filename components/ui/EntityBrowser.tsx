@@ -3,12 +3,18 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 
+export type BrowserLink = {
+  href: string;
+  label: string;
+};
+
 export type BrowserRow = {
   id: string;
   href: string;
   title: string;
   searchText: string;
   values: Record<string, string>;
+  valueLinks?: Record<string, BrowserLink[]>;
 };
 
 export type BrowserColumn = {
@@ -133,9 +139,26 @@ export function EntityBrowser({
                 {columns.map((column, index) => (
                   <td key={column.id} className="px-4 py-3">
                     {index === 0 ? (
-                      <Link href={row.href} className="font-medium hover:text-teal-deep">
+                      <Link
+                        href={row.href}
+                        className="font-medium text-teal-deep underline decoration-teal/40 underline-offset-2 hover:decoration-teal"
+                      >
                         {row.title}
                       </Link>
+                    ) : row.valueLinks?.[column.id]?.length ? (
+                      <span>
+                        {row.valueLinks[column.id].map((link, linkIndex) => (
+                          <span key={link.href}>
+                            {linkIndex > 0 ? <span className="text-muted">, </span> : null}
+                            <Link
+                              href={link.href}
+                              className="text-teal-deep underline decoration-teal/40 underline-offset-2 hover:decoration-teal"
+                            >
+                              {link.label}
+                            </Link>
+                          </span>
+                        ))}
+                      </span>
                     ) : (
                       row.values[column.id] || "—"
                     )}

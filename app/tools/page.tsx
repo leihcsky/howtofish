@@ -26,6 +26,11 @@ export default function ToolsIndexPage() {
           description="Choose an island and bait, then see what can show up."
         />
         <CardLink
+          href="/fish/locations"
+          title="Fish by island"
+          description="Every fish listed under the island where you catch it."
+        />
+        <CardLink
           href="/tracker"
           title="Collection Tracker"
           description="Check off fish you have already caught. Saved only in this browser."

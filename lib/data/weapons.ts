@@ -60,3 +60,9 @@ export function getWeaponBySlug(slug: string): Weapon | undefined {
 export function getWeaponById(id: string): Weapon | undefined {
   return weapons.find((entry) => entry.id === id);
 }
+
+export function weaponKindLabel(weapon: Weapon): string {
+  if (weapon.class === "Weapon") return "Firearm";
+  if (weapon.class === "FishingRodCrab") return "Crab rod";
+  return weapon.class ?? "";
+}

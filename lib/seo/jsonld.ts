@@ -1,4 +1,4 @@
-import { GAME_NAME, getSiteUrl, HOME_DESCRIPTION, SITE_NAME, SITE_TAGLINE } from "@/lib/site";
+import { GAME_NAME, canonicalUrl, HOME_DESCRIPTION, SITE_NAME, SITE_TAGLINE } from "@/lib/site";
 
 export type Crumb = {
   name: string;
@@ -6,7 +6,7 @@ export type Crumb = {
 };
 
 export function websiteJsonLd() {
-  const url = getSiteUrl();
+  const url = canonicalUrl("/");
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
@@ -21,7 +21,7 @@ export function websiteJsonLd() {
     },
     potentialAction: {
       "@type": "SearchAction",
-      target: `${url}/search?q={search_term_string}`,
+      target: `${canonicalUrl("/search")}?q={search_term_string}`,
       "query-input": "required name=search_term_string",
     },
   };
@@ -35,7 +35,7 @@ export function breadcrumbJsonLd(crumbs: Crumb[]) {
       "@type": "ListItem",
       position: index + 1,
       name: crumb.name,
-      item: new URL(crumb.path, getSiteUrl()).toString(),
+      item: canonicalUrl(crumb.path),
     })),
   };
 }
@@ -55,6 +55,42 @@ export function faqPageJsonLd(faqs: Array<{ question: string; answer: string }>)
   };
 }
 
+export function collectionPageJsonLd(input: {
+  name: string;
+  description: string;
+  path: string;
+  items: Array<{ name: string; path: string }>;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: input.name,
+    description: input.description,
+    url: canonicalUrl(input.path),
+    isPartOf: {
+      "@type": "WebSite",
+      name: SITE_NAME,
+      url: canonicalUrl("/"),
+    },
+    about: {
+      "@type": "VideoGame",
+      name: GAME_NAME,
+      alternateName: "How to Fish game",
+    },
+    mainEntity: {
+      "@type": "ItemList",
+      name: input.name,
+      numberOfItems: input.items.length,
+      itemListElement: input.items.map((item, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: item.name,
+        url: canonicalUrl(item.path),
+      })),
+    },
+  };
+}
+
 export function articleJsonLd(input: {
   title: string;
   description?: string;
@@ -66,7 +102,7 @@ export function articleJsonLd(input: {
     "@type": "Article",
     headline: input.title,
     description: input.description ?? SITE_TAGLINE,
-    mainEntityOfPage: new URL(input.path, getSiteUrl()).toString(),
+    mainEntityOfPage: canonicalUrl(input.path),
     dateModified: input.dateModified,
     author: {
       "@type": "Organization",

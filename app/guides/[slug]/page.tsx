@@ -58,7 +58,7 @@ export default async function GuideDetailPage({ params }: PageProps<"/guides/[sl
       />
       <Paragraphs text={guide.body} />
       <RelatedGroup title="Related Fish" links={fishLinks(guide.relatedFish)} />
-      <RelatedGroup title="Related Bait & items" links={itemLinks(guide.relatedItems)} />
+      <RelatedGroup title="Related bait & trophies" links={itemLinks(guide.relatedItems)} />
       <RelatedGroup title="Related Quests" links={questLinks(guide.relatedQuests)} />
       <RelatedGroup title="Related Islands" links={islandLinks(guide.relatedIslands)} />
       <p className="text-sm text-muted">

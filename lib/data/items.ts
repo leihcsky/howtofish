@@ -14,7 +14,7 @@ function normalizeDumpItem(input: unknown): Item {
     name: str(row.name, "Unknown item"),
     nameZh: optStr(row.nameZh),
     description: questItem ? "Quest trophy from the game dump." : optStr(row.internalName),
-    category: questItem ? "Trophy" : "Item",
+    category: questItem ? "Trophy" : "Pickup",
     cost: optNum(row.cost),
     sellPrice: optNum(row.sellPrice),
     questItem,

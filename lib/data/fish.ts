@@ -9,6 +9,7 @@ import {
   unique,
 } from "@/lib/data/derive";
 import { asRecord, optBool, optNum, optStr, str } from "@/lib/data/normalize";
+import { formatChance } from "@/lib/format";
 
 function catchEntry(input: unknown): CatchEntry | undefined {
   const row = asRecord(input);
@@ -77,24 +78,49 @@ export function normalizeFish(input: unknown): Fish {
   };
 }
 
+export type CatchTableRow = {
+  baitName: string;
+  baitSlug?: string;
+  islandName?: string;
+  islandSlug?: string;
+  chance: number;
+};
+
+export function getFishCatchTable(fish: Fish): CatchTableRow[] {
+  return fish.caughtWith.map((entry) => {
+    const bait = getBaitByInternalName(entry.bait);
+    const islandSlug = bait?.island ? (islandSlugForNumber(bait.island) ?? undefined) : undefined;
+    return {
+      baitName: bait?.name ?? entry.bait,
+      baitSlug: bait?.slug,
+      islandName: islandSlug ? islandNameForSlug(islandSlug) : undefined,
+      islandSlug,
+      chance: entry.chance,
+    };
+  });
+}
+
 function catchSummary(fish: Fish): string | undefined {
   if (!fish.caughtWith.length) {
     if (fish.slug === "albatross") {
-      return "Combat encounter on Rocks Island. Not caught with bait.";
+      return "Albatross is a combat encounter on Rocks Island, not a bait catch.";
     }
     if (fish.slug === "mutated-bowhead-whale") {
-      return "Volcano Island boss. Not caught with bait.";
+      return "Mutated Bowhead Whale is the Volcano Island boss. You do not catch it with bait.";
     }
     return undefined;
   }
-  const parts = fish.caughtWith.map((entry) => {
-    const bait = getBaitByInternalName(entry.bait);
-    const island = bait?.island ? islandNameForSlug(islandSlugForNumber(bait.island) ?? "") : "";
-    const where = island ? ` on ${island}` : "";
-    return `${bait?.name ?? entry.bait}${where} (${(entry.chance * 100).toFixed(1)}%)`;
-  });
+  const table = getFishCatchTable(fish);
+  const islands = [...new Set(table.map((row) => row.islandName).filter(Boolean))];
+  const baits = [...new Set(table.map((row) => row.baitName))];
+  const best = table.reduce((top, row) => (row.chance > top.chance ? row : top), table[0]);
+  const where = islands.length ? ` on ${islands.join(" and ")}` : "";
+  const withBait = baits.length ? ` with ${baits.join(" or ")}` : "";
+  const bestLine = best
+    ? ` Best listed chance is ${formatChance(best.chance)} with ${best.baitName}.`
+    : "";
   const rod = fish.rod ? ` Use the ${fish.rod}.` : "";
-  return `Catch table from bait weights: ${parts.join("; ")}.${rod}`;
+  return `${fish.name} is caught${where}${withBait}.${bestLine}${rod}`;
 }
 
 const fish = (Array.isArray(rawFish) ? rawFish : [])

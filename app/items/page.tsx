@@ -6,8 +6,9 @@ import { uniqueStrings } from "@/lib/format";
 import { pageMetadata } from "@/lib/seo/metadata";
 
 export const metadata = pageMetadata({
-  title: "Items",
-  description: "Quest trophies and pickups in the How to Fish game. Baits live in the Bait database.",
+  title: "Trophies",
+  description:
+    "Quest trophies and pickups in the How to Fish game, such as fins, shells, and skeletons. Bait is under Bait. Weapons are under Weapons.",
   path: "/items",
 });
 
@@ -32,20 +33,20 @@ export default function ItemsIndexPage() {
       <PageHeader
         crumbs={[
           { name: "Home", path: "/" },
-          { name: "Items", path: "/items" },
+          { name: "Trophies", path: "/items" },
         ]}
-        title="Items"
-        description="Trophies and pickups in the How to Fish game. For lures and catch tables, use the Bait database."
+        title="Trophies"
+        description="Fins, shells, skeletons, and a few pickups. These are not bait or weapons. Keep quest trophies until the NPC takes them."
         actions={
           <Link href="/bait" className="text-sm text-teal-deep hover:underline">
-            Bait Database
+            Bait
           </Link>
         }
       />
       <EntityBrowser
         rows={rows}
         columns={[
-          { id: "title", label: "Item" },
+          { id: "title", label: "Name" },
           { id: "category", label: "Category" },
           { id: "value", label: "Value" },
         ]}
@@ -57,8 +58,8 @@ export default function ItemsIndexPage() {
             options: uniqueStrings(items.map((entry) => entry.category)),
           },
         ]}
-        searchPlaceholder="Search items..."
-        emptyLabel="No items match those filters."
+        searchPlaceholder="Search trophies..."
+        emptyLabel="No trophies match those filters."
       />
     </div>
   );

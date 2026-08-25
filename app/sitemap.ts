@@ -6,10 +6,9 @@ import { getAllIslands } from "@/lib/data/islands";
 import { getAllItems } from "@/lib/data/items";
 import { getAllQuests } from "@/lib/data/quests";
 import { getAllWeapons } from "@/lib/data/weapons";
-import { getSiteUrl } from "@/lib/site";
+import { canonicalUrl } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = getSiteUrl();
   const now = new Date();
 
   const staticPaths = [
@@ -42,7 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   return [...staticPaths, ...entityPaths].map((path) => ({
-    url: `${base}${path}`,
+    url: canonicalUrl(path || "/"),
     lastModified: now,
   }));
 }
