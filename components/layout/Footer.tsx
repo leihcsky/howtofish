@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { getGameVersion } from "@/lib/data/version";
-import { NAV, SITE_NAME } from "@/lib/site";
+import { LEGAL_NAV, NAV, SITE_NAME } from "@/lib/site";
 
 export function Footer() {
   const version = getGameVersion();
@@ -44,18 +44,15 @@ export function Footer() {
                 Guides
               </Link>
             </li>
-            <li>
-              <Link href="/about" className="hover:text-sun">
-                About
-              </Link>
-            </li>
-            <li>
-              <Link href="/privacy" className="hover:text-sun">
-                Privacy
-              </Link>
-            </li>
           </ul>
         </div>
+      </div>
+      <div className="mx-auto flex max-w-6xl flex-wrap gap-x-4 gap-y-2 border-t border-foam/10 px-4 py-4 text-sm text-foam/80">
+        {LEGAL_NAV.map((item) => (
+          <Link key={item.href} href={item.href} className="hover:text-sun">
+            {item.label}
+          </Link>
+        ))}
       </div>
     </footer>
   );

@@ -9,6 +9,15 @@ export const SITE_TAGLINE =
   "Search the How to Fish game DB for what you're stuck on, or browse fish, bait, bosses, islands, and guides.";
 export const SITE_ORIGIN = "https://howtofishgamehelper.org";
 export const SITE_DESCRIPTION = HOME_DESCRIPTION;
+export const GA_MEASUREMENT_ID = "G-D9SLMZEWDB";
+export const SITE_CONTACT_EMAIL = "hello@howtofishgamehelper.org";
+export const LEGAL_EFFECTIVE_DATE = "26 August 2026";
+export const LEGAL_NAV = [
+  { href: "/about", label: "About" },
+  { href: "/contact", label: "Contact" },
+  { href: "/privacy", label: "Privacy" },
+  { href: "/terms", label: "Terms" },
+] as const;
 
 export function getSiteUrl() {
   const raw = process.env.NEXT_PUBLIC_SITE_URL?.trim() || SITE_ORIGIN;

@@ -22,7 +22,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/tools/fish-finder",
     "/tracker",
     "/about",
+    "/contact",
     "/privacy",
+    "/terms",
   ];
 
   const entityPaths = [
