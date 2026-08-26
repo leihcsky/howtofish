@@ -42,7 +42,7 @@ export function TrackerClient({ fish }: { fish: TrackerFish[] }) {
         type="search"
         value={query}
         onChange={(event) => setQuery(event.target.value)}
-        placeholder="Search"
+        placeholder="Search fish..."
         className="w-full rounded-xl border border-line bg-paper px-4 py-2.5 outline-none ring-teal focus:ring-2 md:max-w-md"
       />
 

@@ -37,8 +37,8 @@ export const ISLAND_HOPS: Record<string, IslandHop> = {
     arrive: "Sail from Lighthouse Island after the boat works. Ham and French Fry do not cover this water.",
     leave: "Leech Bait is 100% Giant Piranha. Keep the skeleton or Desert Island stays locked.",
     keepItemSlugs: ["giantpiranhaskeleton"],
-    guideHref: "/guides/how-to-unlock-forest-island",
-    guideLabel: "Unlock Forest Island",
+    guideHref: "/guides/how-to-get-the-boat-key",
+    guideLabel: "Get the boat, then sail",
   },
   "desert-island": {
     baitSlugs: ["standard-lure", "carrot"],
@@ -48,7 +48,7 @@ export const ISLAND_HOPS: Record<string, IslandHop> = {
     leave: "Carrot hooks Pufferfish. Keep the fin for the hop to Rocks Island.",
     keepItemSlugs: ["pufferfish-fin"],
     guideHref: "/guides/how-to-unlock-island-3",
-    guideLabel: "Unlock Desert Island",
+    guideLabel: "Do not sell the skeleton",
   },
   "rocks-island": {
     baitSlugs: ["professional-lure"],

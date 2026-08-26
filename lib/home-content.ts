@@ -8,7 +8,7 @@ export const HOME_FAQS: HomeFaq[] = [
   {
     question: "What is this How to Fish game website?",
     answer:
-      "This is fan-made help for the How to Fish game on Steam by Dazed Games. You can look up fish, bait, bosses, islands, and weapons, read short guides when you get stuck, and use a fish finder to see what a bait can catch on each island. It is not an official wiki.",
+      "This is fan-made help for the How to Fish game on Steam by Dazed Games. The Database menu is a How to Fish game DB for fish, bait, bosses, islands, and weapons. You can also read short guides when you get stuck, and use a fish finder to see what a bait can catch on each island. It is not an official wiki.",
     links: [{ href: "/about", label: "About the site" }],
   },
   {
@@ -34,7 +34,7 @@ export const HOME_FAQS: HomeFaq[] = [
       "Each boss page lists location, bait, HP, and related guides. Common stuck points include Spider Crab for the boat, Giant Piranha on Forest Island, Pufferfish on Desert Island, and the volcanic whale at the end. Bring a bought firearm for high-HP bosses, and keep quest trophies until the NPC takes them.",
     links: [
       { href: "/bosses", label: "Bosses" },
-      { href: "/guides/how-to-beat-pufferfish", label: "Beat Pufferfish" },
+      { href: "/guides/how-to-beat-pufferfish", label: "Pufferfish Fin" },
       { href: "/guides/best-weapons-for-bosses", label: "Weapons for bosses" },
     ],
   },
@@ -45,7 +45,7 @@ export const HOME_FAQS: HomeFaq[] = [
     links: [
       { href: "/islands", label: "Islands" },
       { href: "/guides/how-to-get-the-boat-key", label: "Boat key" },
-      { href: "/guides/how-to-unlock-island-3", label: "Unlock Island 3" },
+      { href: "/guides/how-to-unlock-island-3", label: "Giant Piranha Skeleton" },
     ],
   },
   {

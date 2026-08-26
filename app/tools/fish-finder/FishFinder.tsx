@@ -55,7 +55,7 @@ export function FishFinder({
           />
         </label>
         <label className="block text-sm">
-          <span className="text-muted">Location</span>
+          <span className="text-muted">Island</span>
           <select
             value={island}
             onChange={(event) => setIsland(event.target.value)}
@@ -85,7 +85,7 @@ export function FishFinder({
           </select>
         </label>
       </div>
-      <p className="text-sm text-muted">{rows.length} fish match.</p>
+      <p className="text-sm text-muted">{rows.length} match{rows.length === 1 ? "" : "es"}.</p>
       <ul className="divide-y divide-line rounded-2xl border border-line bg-paper">
         {rows.map((entry) => {
           const islandNames = entry.locations

@@ -9,6 +9,7 @@ export const metadata = pageMetadata({
   title: "Quests",
   description: "NPC quests in the How to Fish game, including bait, unlock, and money types.",
   path: "/quests",
+  index: false,
 });
 
 export default function QuestsIndexPage() {

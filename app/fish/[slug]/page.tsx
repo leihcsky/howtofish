@@ -196,6 +196,20 @@ export default async function FishDetailPage({ params }: PageProps<"/fish/[slug]
         }
       />
 
+      <p className="text-sm">
+        <Link href="/tools/fish-finder" className="text-teal-deep hover:underline">
+          Fish Finder
+        </Link>
+        {" · "}
+        <Link href="/fish" className="text-teal-deep hover:underline">
+          Fish list
+        </Link>
+        {" · "}
+        <Link href="/fish/locations" className="text-teal-deep hover:underline">
+          Fish by island
+        </Link>
+      </p>
+
       <StatGrid
         stats={[
           { label: "Class", value: fish.class },
@@ -261,20 +275,6 @@ export default async function FishDetailPage({ params }: PageProps<"/fish/[slug]
           ))}
         </dl>
       </section>
-
-      <p className="text-sm text-muted">
-        <Link href="/tools/fish-finder" className="text-teal-deep hover:underline">
-          Fish Finder
-        </Link>
-        {" · "}
-        <Link href="/fish" className="text-teal-deep hover:underline">
-          Fish list
-        </Link>
-        {" · "}
-        <Link href="/fish/locations" className="text-teal-deep hover:underline">
-          Fish by island
-        </Link>
-      </p>
     </article>
   );
 }

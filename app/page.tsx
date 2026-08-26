@@ -62,15 +62,15 @@ export default function HomePage() {
           cannot kill, or an island that will not unlock. This site is built around those problems.
         </p>
         <p className="text-muted">
-          The fish, bait, boss, island, and weapon lists are for quick lookup. The guides walk
-          through common stuck points such as the boat key, leeches, Island 3 bait, Pufferfish, and
-          the volcanic whale. The Fish Finder is for when you already know the island or bait and
-          just want the catch list.
+          The Database lists — fish, bait, bosses, islands, and weapons — are for quick lookup.
+          The guides walk through common stuck points such as the boat key, leeches, Island 3 bait,
+          Pufferfish, and the volcanic whale. The Fish Finder is for when you already know the
+          island or bait and just want the catch list.
         </p>
       </section>
 
       <section>
-        <h2 className="text-2xl font-semibold">Look it up</h2>
+        <h2 className="text-2xl font-semibold">How to Fish game DB</h2>
         <p className="mt-2 max-w-3xl text-muted">
           Start here if you already know the name. Fish pages show location and bait. Bait pages
           show the catch table. Boss pages show HP and how to fight. Island pages show what you

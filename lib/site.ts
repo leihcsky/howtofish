@@ -4,9 +4,9 @@ export const SITE_SHORT_NAME = "How to Fish Game";
 export const HOME_TITLE =
   "How to Fish Game Help: Fish, Bait, Bosses & Islands";
 export const HOME_DESCRIPTION =
-  "Look up fish, bait, bosses, and islands in the How to Fish game on Steam. See what to catch, how to beat bosses, and how to unlock the next island.";
+  "Search the How to Fish game DB for fish, bait, bosses, and islands on Steam. See what to catch, beat bosses, and unlock the next island.";
 export const SITE_TAGLINE =
-  "Search for what you're stuck on, or browse fish, bait, bosses, islands, and guides.";
+  "Search the How to Fish game DB for what you're stuck on, or browse fish, bait, bosses, islands, and guides.";
 export const SITE_ORIGIN = "https://howtofishgamehelper.org";
 export const SITE_DESCRIPTION = HOME_DESCRIPTION;
 

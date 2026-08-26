@@ -261,7 +261,7 @@ export default function WeaponsIndexPage() {
           . If you want
           the step list, see{" "}
           <Link href="/guides/how-to-upgrade-weapons" className="text-teal-deep hover:underline">
-            how to upgrade weapons
+            Knife and Brass Knuckle upgrade costs
           </Link>
           .
         </p>

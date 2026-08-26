@@ -38,3 +38,14 @@ export function BulletList({ items }: { items?: string[] }) {
     </ul>
   );
 }
+
+export function NumberedList({ items }: { items?: string[] }) {
+  if (!items?.length) return null;
+  return (
+    <ol className="list-decimal space-y-2 pl-5">
+      {items.map((item, index) => (
+        <li key={`${index}-${item.slice(0, 24)}`}>{item}</li>
+      ))}
+    </ol>
+  );
+}

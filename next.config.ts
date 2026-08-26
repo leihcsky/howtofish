@@ -6,6 +6,11 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: "/guides/how-to-unlock-forest-island",
+        destination: "/guides/how-to-get-the-boat-key",
+        permanent: true,
+      },
+      {
         source: "/",
         has: [{ type: "host", value: "www.howtofishgamehelper.org" }],
         destination: SITE_ORIGIN,

@@ -22,6 +22,7 @@ export async function generateMetadata({ params }: PageProps<"/items/[slug]">) {
     title: item.name,
     description: item.description || `How to get ${item.name} in the How to Fish game.`,
     path: `/items/${item.slug}`,
+    index: false,
   });
 }
 

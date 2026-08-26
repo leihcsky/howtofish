@@ -22,6 +22,7 @@ export async function generateMetadata({ params }: PageProps<"/quests/[slug]">) 
     title: quest.name,
     description: `${quest.internalName} (${quest.type ?? "quest"}) in the How to Fish game.`,
     path: `/quests/${quest.slug}`,
+    index: false,
   });
 }
 

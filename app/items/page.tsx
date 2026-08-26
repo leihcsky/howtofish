@@ -10,6 +10,7 @@ export const metadata = pageMetadata({
   description:
     "Quest trophies and pickups in the How to Fish game, such as fins, shells, and skeletons. Bait is under Bait. Weapons are under Weapons.",
   path: "/items",
+  index: false,
 });
 
 export default function ItemsIndexPage() {
