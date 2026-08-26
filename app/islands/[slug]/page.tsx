@@ -100,9 +100,7 @@ export default async function IslandDetailPage({ params }: PageProps<"/islands/[
         title={island.name}
         description={summary}
         actions={
-          <Badge>
-            Island {island.island} of {allIslands.length}
-          </Badge>
+          <Badge>{`Island ${island.island} of ${allIslands.length}`}</Badge>
         }
       />
 
